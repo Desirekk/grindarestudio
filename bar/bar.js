@@ -3,7 +3,7 @@
  const script = document.currentScript
  if (!script) return
  // Bez paska w aplikacjach (Steam, Electron) i w osadzonych oknach
- if (!script.dataset.demo && (window.top !== window || /Electron|Steam|Valve/i.test(navigator.userAgent))) return
+ if (!script.dataset.demo && (window.top !== window || /Electron|Steam|Valve|\bOBS\b/i.test(navigator.userAgent))) return
  if (document.body) mount()
  else document.addEventListener('DOMContentLoaded', mount, {once:true})
 
@@ -207,6 +207,8 @@
    }
  }
  function render() {
+   // data-layer: zwinięty pasek pod oknami gry, rozwinięty zawsze na wierzchu
+   host.style.zIndex=!open&&option('layer')||'2147483646'
    panel.className=[position, /^(left|right)$/.test(position)?'side':'',open?'open':'',hidden?'folded':''].join(' ')
    btn.setAttribute('aria-expanded',String(open))
    nav.inert=!open
