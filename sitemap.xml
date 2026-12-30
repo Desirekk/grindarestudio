@@ -1,101 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- Main Pages - English -->
-  <url>
-    <loc>https://grindarestudio.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grindarestudio.com/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://grindarestudio.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://grindarestudio.com/ro/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grindarestudio.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://grindarestudio.com/hi/"/>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <!-- Polish Version -->
-  <url>
-    <loc>https://grindarestudio.com/pl/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grindarestudio.com/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://grindarestudio.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://grindarestudio.com/ro/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grindarestudio.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://grindarestudio.com/hi/"/>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Romanian Version -->
-  <url>
-    <loc>https://grindarestudio.com/ro/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grindarestudio.com/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://grindarestudio.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://grindarestudio.com/ro/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grindarestudio.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://grindarestudio.com/hi/"/>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Spanish Version -->
-  <url>
-    <loc>https://grindarestudio.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grindarestudio.com/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://grindarestudio.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://grindarestudio.com/ro/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grindarestudio.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://grindarestudio.com/hi/"/>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Hindi Version -->
-  <url>
-    <loc>https://grindarestudio.com/hi/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grindarestudio.com/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://grindarestudio.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://grindarestudio.com/ro/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grindarestudio.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://grindarestudio.com/hi/"/>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://grindarestudio.com/services.html</loc>
-    <lastmod>2025-02-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Projects -->
-  <url>
-    <loc>https://grindarestudio.com/light-and-shadow/</loc>
-    <lastmod>2025-02-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Portfolio -->
-  <url>
-    <loc>https://grindarestudio.com/portfolio/aurum-roofing/</loc>
-    <lastmod>2025-02-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog -->
-  <url>
-    <loc>https://grindarestudio.com/blog/why-your-business-needs-professional-website-2026.html</loc>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://grindarestudio.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/games.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/tools.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/grindveil.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/boneborn.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/nanostrike.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/pulsewave.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/chat-arena.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/albionoracle.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/tibiavault.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/about.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/news.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/contact.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://grindarestudio.com/pl/</loc></url>
+  <url><loc>https://grindarestudio.com/ro/</loc></url>
+  <url><loc>https://grindarestudio.com/es/</loc></url>
+  <url><loc>https://grindarestudio.com/hi/</loc></url>
+  <url><loc>https://grindarestudio.com/services.html</loc></url>
+  <url><loc>https://grindarestudio.com/light-and-shadow/</loc></url>
+  <url><loc>https://grindarestudio.com/portfolio/aurum-roofing/</loc></url>
+  <url><loc>https://grindarestudio.com/blog/why-your-business-needs-professional-website-2026.html</loc></url>
 </urlset>
