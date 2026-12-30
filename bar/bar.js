@@ -219,6 +219,11 @@
    measure()
  }
  function update() {
+   // Strona szersza niż ekran telefonu (stała szerokość): pasek trzyma się widocznej części
+   const view=document.documentElement.clientWidth
+   host.style.right='0px'
+   host.style.width='auto'
+   if (mobile.matches && host.offsetWidth>view+1) { host.style.right='auto'; host.style.width=view+'px' }
    const mode=(mobile.matches && option('positionMobile')) || option('position')
    position=['top','left','right','bottom'].includes(mode)?mode:'top'
    const handleOffset=parseFloat((mobile.matches&&option('handleOffsetMobile'))||option('handleOffset'))
