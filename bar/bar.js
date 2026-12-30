@@ -221,7 +221,7 @@
  function update() {
    const mode=(mobile.matches && option('positionMobile')) || option('position')
    position=['top','left','right','bottom'].includes(mode)?mode:'top'
-   const handleOffset=parseFloat(option('handleOffset'))
+   const handleOffset=parseFloat((mobile.matches&&option('handleOffsetMobile'))||option('handleOffset'))
    panel.style.setProperty('--handle-offset',(Number.isFinite(handleOffset)?handleOffset:50)+'%')
    const offset=parseFloat(option('offset'))
    panel.style.setProperty('--offset',(Number.isFinite(offset)?Math.max(0,Math.min(100,offset)):50)+'%')
