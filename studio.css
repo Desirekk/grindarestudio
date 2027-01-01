@@ -218,7 +218,7 @@ footer{padding-top:clamp(50px,5.5vw,100px);font-size:clamp(14px,1.04vw,19px)}
 .info h1{display:flex;align-items:center;gap:.28em;font-size:clamp(28px,3.25vw,60px);margin:.62em 0 .5em 0}
 .info h1 .icon{width:1.35em;height:1.35em;object-fit:contain}
 .info .word{width:76%;max-height:11vw;object-fit:contain;object-position:left;filter:drop-shadow(0 5px 8px #72430066)}
-.page-nanostrike .info .word,.page-pulsewave .info .word{width:100%;filter:drop-shadow(0 2px 2px #140925)}
+.page-nanostrike .info .word,.page-glassong .info .word{width:100%;filter:drop-shadow(0 2px 2px #140925)}
 .info b{font-size:.83em}
 .info p{margin:.9em 0}
 .info .cta{margin-top:1.65em}
@@ -233,7 +233,7 @@ footer{padding-top:clamp(50px,5.5vw,100px);font-size:clamp(14px,1.04vw,19px)}
 .monitor{position:relative;background:#141316;border:8px solid #141316;box-shadow:0 0 0 2px #7776,0 12px 25px #0003;border-radius:14px;overflow:hidden}
 .monitor img{aspect-ratio:16/9;display:block}
 .page-chat-arena .monitor img,.page-albionoracle .monitor img,.page-tibiavault .monitor img{aspect-ratio:1.6}
-.page-pulsewave .monitor img{aspect-ratio:2.39}
+.page-glassong .monitor img{aspect-ratio:2.39}
 .feature-list>*{display:block;width:100%;text-align:left;padding:1.15em 0 1.15em 1.4em;border-left:3px solid #ffffff36}
 .feature-list strong{display:block;font-size:1.35em;letter-spacing:-.04em}
 .feature-list span{display:block;color:#d2cfd3;margin-top:.3em;font-size:.93em}
@@ -348,7 +348,7 @@ dialog [data-step="1"] svg{transform:rotate(180deg)}
  .info{display:contents}
  .info h1{font-size:clamp(32px,9vw,48px);margin:0}
  .info .word{width:60%;max-height:26vw}
- .page-nanostrike .info .word,.page-pulsewave .info .word{width:78%}
+ .page-nanostrike .info .word,.page-glassong .info .word{width:78%}
  .info b{font-size:15px;margin-top:-12px}
  .gallery{grid-row:4}
  .detail .machine{width:100%;margin:3vw auto}
