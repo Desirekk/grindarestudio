@@ -20,8 +20,8 @@
  document.body.prepend(spacer)
  host.style.cssText += ';display:block;position:fixed;inset:0;z-index:2147483646;pointer-events:none;margin:0;padding:0;border:0;width:auto;height:auto;'
 
- const products=[["Grindveil","https://grindveil.com","#cd9aff"],["Boneborn","https://boneborn.com/en/","#ffbd47"],["NANOSTRIKE","https://playnanostrike.com","#6fe1ff"],["Pulsewave","https://pulsewavegame.com","#ff89dc"],["Chat Arena","https://chatarena.win","#ffbd52"],["AlbionOracle","https://albionoracle.com","#ff9283"],["TibiaVault","https://tibiavault.com","#ffcd76"]]
- const src=id=>new URL('media/'+id+'.webp',script.src).href
+ const products=[["Grindveil","https://grindveil.com","#cd9aff"],["Boneborn","https://boneborn.com/en/","#ffbd47"],["NANOSTRIKE","https://playnanostrike.com","#6fe1ff"],["Glassong","https://glassong.com","#4fe0cf"],["Chat Arena","https://chatarena.win","#ffbd52"],["AlbionOracle","https://albionoracle.com","#ff9283"],["TibiaVault","https://tibiavault.com","#ffcd76"]]
+ const src=id=>new URL('media/'+(id==='i3'?'glassong':id)+'.webp',script.src).href
  const root=host.attachShadow({mode:'open'})
  const get=s=>root.querySelector(s)
  const css=`
@@ -233,7 +233,7 @@
    const offset=parseFloat(option('offset'))
    panel.style.setProperty('--offset',(Number.isFinite(offset)?Math.max(0,Math.min(100,offset)):50)+'%')
    get('.studio').href=option('home')||'https://grindarestudio.com/'
-   const current=(option('current')||location.hostname).toLowerCase().trim()
+   const current=(option('current')||location.hostname).toLowerCase().trim().replace(/^(.*\.)?pulsewave(game\.com)?$/,'glassong') // the game's old name
    const i=Math.max(0,products.findIndex(([name,url])=>{
      const domain=new URL(url).hostname
      return domain===current||current.endsWith('.'+domain)||name.toLowerCase()===current
